@@ -49,12 +49,13 @@ const AppLayout = () => {
           flexDirection="column"
         >
           <AlertIcon />
-          <AlertTitle>Important: Neuron Pool App Closing</AlertTitle>
+          <AlertTitle>Important: Looking for Neuron Pool Vectors?</AlertTitle>
           <AlertDescription>
-            This app will be decommissioned in the coming year. Please unstake
-            and withdraw your ICP at your earliest convenience to avoid any
-            interruption. We appreciate your prompt attention and apologize for
-            any inconvenience this may cause.
+            You may have arrived here by mistake. Our new app is available at{" "}
+            <strong>https://vectors.neuronpool.com/</strong>. This legacy
+            staking app will be decommissioned in the coming year. If you have
+            staked here, please unstake and withdraw your ICP at your earliest
+            convenience to avoid any interruption.
           </AlertDescription>
         </Alert>
         <Outlet />
